@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Psikoloji Ağı Brand Colors — White & Teal -->
+    <color name="primary">#008C8C</color>            <!-- Psikoloji Ağı Ana Teal -->
+    <color name="primary_dark">#006666</color>        <!-- Koyu Teal (hover/pressed) -->
+    <color name="primary_light">#E0F4F4</color>       <!-- Açık Teal (arka plan vurgusu) -->
+    <color name="accent">#00B8B8</color>              <!-- Parlak Teal Accent -->
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#FFFFFF</color>             <!-- Client: Saf Beyaz Arka Plan -->
+    <color name="bg_white">#FFFFFF</color>            <!-- Saf Beyaz -->
+    <color name="bg_surface">#F8FFFE</color>          <!-- Hafif yeşilimsi beyaz -->
+    <color name="card_dark">#FFFFFF</color>           <!-- Kart Arka Planı -->
+    <color name="card_teal_light">#E8F8F8</color>     <!-- Teal Tonlu Hafif Kart -->
+
+    <!-- Text Colors -->
+    <color name="text_main">#101010</color>           <!-- Client: Koyu Siyah -->
+    <color name="text_sub">#64748B</color>            <!-- Client: Slate Grey -->
+    <color name="text_hint">#8AABAB</color>           <!-- Placeholder rengi -->
+    <color name="text_white_90">#E6FFFFFF</color>     <!-- Beyaz %90 opaklık -->
+
+    <!-- States -->
+    <color name="error_red">#D32F2F</color>
+    <color name="success_green">#1B8A5A</color>
+    <color name="score_high">#00897B</color>          <!-- Yüksek uyum skoru -->
+    <color name="score_mid">#F57C00</color>           <!-- Orta uyum skoru -->
+    <color name="warning_amber">#FF8F00</color>
+
+    <!-- Bottom Navigation -->
+    <color name="nav_selected">#008C8C</color>
+    <color name="nav_unselected">#94A3B8</color>
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_indicator">#E0F4F4</color>
+
+    <!-- Divider & Border -->
+    <color name="divider">#C8E6E6</color>
+    <color name="border">#B2DFDF</color>
+
+    <!-- Mood Colors (Harmonious Scale 1-10) -->
+    <color name="mood_1">#E57373</color>
+    <color name="mood_2">#FF8A65</color>
+    <color name="mood_3">#FFB74D</color>
+    <color name="mood_4">#FFD54F</color>
+    <color name="mood_5">#FFF176</color>
+    <color name="mood_6">#D4E157</color>
+    <color name="mood_7">#9CCC65</color>
+    <color name="mood_8">#80CBC4</color>
+    <color name="mood_9">#4DB6AC</color>
+    <color name="mood_10">#008C8C</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Doğrulama Kodu Gerekli"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_main"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvOtpMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lütfen e-posta adresinize gönderilen 6 haneli kodu aşağıdaki alana giriniz.\n(Geliştirme aşamasında '123456' kodunu kullanabilirsiniz)"
+        android:textSize="13sp"
+        android:textColor="@color/text_sub"
+        android:layout_marginBottom="20dp"
+        android:lineSpacingMultiplier="1.2" />
+
+    <!-- Code Input field -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.PA.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Doğrulama Kodu (6 Hane)"
+        app:startIconDrawable="@android:drawable/ic_dialog_info"
+        app:startIconTint="@color/primary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etOtpCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:maxLength="6"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:importantForAutofill="no" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Dialog buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="24dp"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnOtpCancel"
+            style="@style/Widget.PA.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="İptal"
+            android:textColor="@color/text_sub" />
+
+        <Button
+            android:id="@+id/btnOtpVerify"
+            style="@style/Widget.PA.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:text="Onayla ve Giriş Yap" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Mood Score Indicator -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/moodColorBadge"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/primary"
+                app:cardElevation="0dp">
+                <TextView
+                    android:id="@+id/tvItemMoodScore"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="7"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:gravity="center" />
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginLeft="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvItemDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="15 Mayıs 2026"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_main" />
+
+                <TextView
+                    android:id="@+id/tvItemMoodLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="İyi hissediyorum"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_sub" />
+            </LinearLayout>
+
+            <!-- Shared Icon -->
+            <ImageView
+                android:id="@+id/ivItemShared"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@android:drawable/presence_online"
+                app:tint="@color/success_green"
+                android:visibility="gone"
+                android:contentDescription="Terapistle paylaşıldı" />
+
+            <!-- Options menu indicator or delete -->
+            <ImageView
+                android:id="@+id/btnItemDelete"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginLeft="8dp"
+                android:src="@android:drawable/ic_menu_delete"
+                app:tint="@color/error_red"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground" />
+        </LinearLayout>
+
+        <!-- Details -->
+        <TextView
+            android:id="@+id/tvItemDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Duygular: Huzurlu, Mutlu\nAktiviteler: Kitap Okuma"
+            android:textSize="13sp"
+            android:textColor="@color/text_main"
+            android:lineSpacingMultiplier="1.2" />
+
+        <!-- Optional Note -->
+        <TextView
+            android:id="@+id/tvItemNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/primary_light"
+            android:padding="10dp"
+            android:text="Bugün kendimi çok üretken hissettim."
+            android:textSize="13sp"
+            android:textStyle="italic"
+            android:textColor="@color/text_main"
+            android:visibility="gone"/>
+
+        <!-- Sleep / Energy metrics -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvItemSleepInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💤 8.0s (K: 3/5)"
+                android:textSize="12sp"
+                android:textColor="@color/text_sub" />
+
+            <TextView
+                android:id="@+id/tvItemEnergyInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:text="⚡ Enerji: 4/5"
+                android:textSize="12sp"
+                android:textColor="@color/text_sub" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

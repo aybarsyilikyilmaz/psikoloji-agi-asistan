@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_psy_appointments"
+        android:icon="@drawable/ic_appointments"
+        android:title="Randevular" />
+    <item
+        android:id="@+id/nav_psy_clients"
+        android:icon="@drawable/ic_clients"
+        android:title="Danışanlar" />
+    <item
+        android:id="@+id/nav_psy_calendar"
+        android:icon="@drawable/ic_calendar_psy"
+        android:title="Takvim" />
+    <item
+        android:id="@+id/nav_psy_profile"
+        android:icon="@drawable/ic_profile_psy"
+        android:title="Profil" />
+</menu>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Top Row: Name + Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvPatientName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="A*** Y***"
+                android:textSize="16sp"
+                android:textColor="#1A1A2E"
+                android:fontFamily="@font/poppins_bold" />
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bekliyor"
+                android:textSize="12sp"
+                android:textColor="#FB8C00"
+                android:background="@drawable/bg_status_pending"
+                android:fontFamily="@font/poppins_regular" />
+        </LinearLayout>
+
+        <!-- Session Type -->
+        <TextView
+            android:id="@+id/tvSessionType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Online • Bireysel Terapi"
+            android:textSize="13sp"
+            android:textColor="#78909C"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="4dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0F0F0"
+            android:layout_marginVertical="12dp" />
+
+        <!-- Requested Dates -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="İstenen Tarihler"
+            android:textSize="11sp"
+            android:textColor="#0aa39a"
+            android:fontFamily="@font/poppins_bold"
+            android:textAllCaps="true"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:id="@+id/tvDates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 7 Haz 10:00 • 8 Haz 14:00 • 9 Haz 11:00"
+            android:textSize="13sp"
+            android:textColor="#546E7A"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="4dp" />
+
+        <!-- Action Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAction"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="İncele ve Yanıtla"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_bold"
+            android:backgroundTint="#0aa39a"
+            android:textColor="@android:color/white"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

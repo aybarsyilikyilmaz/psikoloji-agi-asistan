@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Bugünüm" />
+
+    <item
+        android:id="@+id/nav_insights"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Gelişimim" />
+
+    <item
+        android:id="@+id/nav_explore"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Keşfet" />
+
+    <item
+        android:id="@+id/nav_match"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Uzman Bul" />
+
+</menu>

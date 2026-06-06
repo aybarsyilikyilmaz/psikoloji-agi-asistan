@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_pa_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_pa_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PsikolojiAgiAsistan"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MatchTestActivity"
+            android:exported="false"
+            android:label="Eşleştirme Testi"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".MatchResultActivity"
+            android:exported="false"
+            android:label="Eşleşme Sonucu"
+            android:parentActivityName=".MatchTestActivity" />
+
+        <activity
+            android:name=".PsychologistProfileActivity"
+            android:exported="false"
+            android:label="Uzman Profili" />
+
+        <activity
+            android:name=".AppointmentBookingActivity"
+            android:exported="false"
+            android:label="Randevu Talebi" />
+
+        <activity
+            android:name=".MoodDashboardActivity"
+            android:exported="false"
+            android:label="@string/title_activity_mood_dashboard"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false"
+            android:label="Uygulama Bilgileri" />
+
+        <activity
+            android:name=".AuthActivity"
+            android:exported="false"
+            android:label="Giriş / Kayıt" />
+
+        <activity
+            android:name=".MoodEntryActivity"
+            android:exported="false"
+            android:label="@string/title_activity_mood_entry"
+            android:parentActivityName=".MoodDashboardActivity" />
+
+        <activity
+            android:name=".MoodHistoryActivity"
+            android:exported="false"
+            android:label="@string/title_activity_mood_history"
+            android:parentActivityName=".MoodDashboardActivity" />
+
+        <activity
+            android:name=".MoodChartActivity"
+            android:exported="false"
+            android:label="@string/title_activity_mood_chart"
+            android:parentActivityName=".MoodDashboardActivity" />
+
+        <activity
+            android:name=".PsychologistDashboardActivity"
+            android:exported="false"
+            android:label="Psikolog Paneli" />
+
+        <activity
+            android:name=".AppointmentDetailActivity"
+            android:exported="false"
+            android:label="Randevu Detayı" />
+
+        <activity
+            android:name=".ClientDetailActivity"
+            android:exported="false"
+            android:label="Danışan Detayı" />
+
+        <activity
+            android:name=".SessionTranscriptActivity"
+            android:exported="false"
+            android:label="Seans Notları" />
+
+        <activity
+            android:name=".PsyProfileEditActivity"
+            android:exported="false"
+            android:label="Profili Düzenle" />
+
+        <service
+            android:name=".service.AppointmentReminderService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <receiver
+            android:name=".receiver.AppointmentReminderReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.psikolojiagi.asistan.ACTION_REMINDER_NOTIFICATION" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

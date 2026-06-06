@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_day_selector_selected">
+
+    <TextView
+        android:id="@+id/tvSelectedTimeText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="05 Haziran Çarşamba - 14:00"
+        android:textSize="14sp"
+        android:textColor="#009B7A"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/btnRemoveTime"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:tint="#009B7A"
+        android:contentDescription="Kaldır" />
+
+</LinearLayout>

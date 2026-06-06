@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">PA Engelsiz Asistan</string>
+    <string name="title_activity_support_category">Sosyal Destek Grupları</string>
+    <string name="title_activity_appointment">Randevu Oluştur</string>
+    
+    <!-- MainActivity strings -->
+    <string name="welcome_heading">Psikoloji Ağı\nEngelsiz Destek Asistanı</string>
+    <string name="welcome_description">Terapi ve psikolojik desteğe erişimde zorluk çeken dezavantajlı bireyler için geliştirilmiş sosyal yardım asistanı.</string>
+    <string name="hint_username">Adınız Soyadınız</string>
+    <string name="hint_user_phone">Telefon Numaranız</string>
+    <string name="btn_login_accessible">Engelsiz Giriş Yap</string>
+    <string name="guest_login">Giriş Yapmadan Devam Et</string>
+    <string name="validation_error_name">Lütfen geçerli bir isim giriniz.</string>
+    
+    <!-- SupportCategoryActivity strings -->
+    <string name="categories_header">Size Nasıl Yardımcı Olabiliriz?</string>
+    <string name="categories_sub">Size uygun sosyal fayda programını seçerek hızlıca ücretsiz randevu oluşturabilirsiniz.</string>
+    
+    <!-- AppointmentActivity strings -->
+    <string name="appointment_header">Hızlı Randevu Talebi</string>
+    <string name="appointment_sub">Seçilen Program: %s</string>
+    <string name="hint_date">Tarih Seçiniz (Örn: 2026-06-15)</string>
+    <string name="hint_time">Saat Seçiniz (Örn: 14:00)</string>
+    <string name="hint_notes">İhtiyacınızı veya durumunuzu kısaca yazın...</string>
+    <string name="btn_submit_appointment">Randevu Talebini Gönder</string>
+    
+    <!-- Accessibility Labels -->
+    <string name="desc_logo">Psikoloji Ağı Engelsiz Giriş Görseli</string>
+    <string name="desc_kategori_list">Sosyal destek programları listesi</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_home">Bugünüm</string>
+    <string name="tab_insights">Gelişimim</string>
+    <string name="tab_explore">Keşfet</string>
+    <string name="tab_match">Uzman Bul</string>
+
+    <!-- Mood Tracker strings -->
+    <string name="title_activity_mood_dashboard">Duygu Günlüğüm</string>
+    <string name="title_activity_mood_entry">Günlük Günlük / Mod Kaydı</string>
+    <string name="title_activity_mood_history">Mod Geçmişim</string>
+    <string name="title_activity_mood_chart">Mod Analizi &amp; Grafikler</string>
+    <string name="btn_mood_tracker">Günlük Mod Takibi</string>
+    
+    <string name="mood_label_title">Bugün Nasıl Hissediyorsun?</string>
+    <string name="mood_1_title">Çok Kötü</string>
+    <string name="mood_3_title">Kötü</string>
+    <string name="mood_5_title">Nötr</string>
+    <string name="mood_7_title">İyi</string>
+    <string name="mood_10_title">Harika</string>
+    
+    <string name="label_sleep">Uyku Durumu</string>
+    <string name="label_sleep_hours">Kaç saat uyudun?</string>
+    <string name="label_sleep_quality">Uyku kalitesi nasıl?</string>
+    
+    <string name="label_energy">Enerji Seviyesi</string>
+    <string name="label_emotions">Hangi duyguları hissediyorsun?</string>
+    <string name="label_activities">Bugün neler yaptın?</string>
+    <string name="label_triggers">Bugün seni ne etkiledi (Tetikleyiciler)?</string>
+    <string name="label_note">Günlük Notu / Düşüncelerin</string>
+    <string name="label_share_therapist">Bu kaydı psikoloğumla paylaş</string>
+    
+    <string name="btn_save_entry">Kaydı Tamamla</string>
+    <string name="btn_view_history">Geçmiş Kayıtlar</string>
+    <string name="btn_view_chart">Grafik ve İstatistikler</string>
+    <string name="btn_add_entry_today">Bugünkü Modunu Kaydet</string>
+    <string name="btn_edit_entry_today">Bugünkü Modunu Güncelle</string>
+    
+    <string name="msg_mood_saved_success">Mod kaydınız başarıyla yüklendi.</string>
+    <string name="msg_mood_save_failed">Mod kaydı kaydedilirken bir hata oluştu.</string>
+
+    <!-- Home Fragment -->
+    <string name="home_greeting">Merhaba, %s</string>
+    <string name="home_subtitle">Bugün kendini nasıl hissediyorsun?</string>
+    <string name="home_no_entry_title">Bugünkü modunu henüz kaydetmedin</string>
+    <string name="home_no_entry_desc">Kendini nasıl hissettiğini kaydetmek sadece 1 dakikanı alır.</string>
+    <string name="home_cta_record">Modunu Kaydet</string>
+    <string name="home_daily_tip_title">Günün İpucu</string>
+
+    <!-- Insights Fragment -->
+    <string name="insights_title">Gelişimim</string>
+    <string name="insights_weekly_title">Haftalık Özet</string>
+    <string name="insights_chart_btn">Detaylı Grafikler</string>
+    <string name="insights_history_btn">Tüm Geçmiş</string>
+    <string name="insights_share_btn">Psikoloğumla Paylaş</string>
+    <string name="insights_no_data">Henüz yeterli veri yok. Birkaç gün mod kaydı yaptıktan sonra burada analizlerin görünecek.</string>
+
+    <!-- Explore Fragment -->
+    <string name="explore_title">Keşfet</string>
+    <string name="explore_subtitle">Psikoloji dünyasından güncel içerikler</string>
+
+    <!-- Match Fragment -->
+    <string name="match_title">Uzman Bul</string>
+    <string name="match_cta_title">Sana uygun uzmanı bulalım</string>
+    <string name="match_cta_desc">Birkaç soruyla ihtiyaçlarına en uygun psikoloğu eşleştiriyoruz.</string>
+    <string name="match_cta_btn">Eşleştirme Testini Başlat</string>
+    <string name="match_last_result">Son Eşleşme Sonucun</string>
+    <string name="match_sessions_title">Seanslarım</string>
+    <string name="match_no_sessions">Henüz aktif bir seansınız bulunmuyor.</string>
+</resources>
